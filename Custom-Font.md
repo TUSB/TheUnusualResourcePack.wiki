@@ -24,10 +24,10 @@
 | n | `minecraft:font/icon/lightning.png` | ![minecraft:font/icon/lightning.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/lightning.png) |
 | l | `minecraft:font/icon/light.png` | ![minecraft:font/icon/light.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/light.png) |
 | d | `minecraft:font/icon/dark.png` | ![minecraft:font/icon/dark.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/dark.png) |
-| ① | `minecraft:font/icon/attack_magic.png` | ![minecraft:font/icon/attack_magic.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/attack_magic.png) |
-| ② | `minecraft:font/icon/defense_magic.png` | ![minecraft:font/icon/defense_magic.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/defense_magic.png) |
-| ③ | `minecraft:font/icon/defense.png` | ![minecraft:font/icon/defense.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/defense.png) |
-| ④ | `minecraft:font/icon/health.png` | ![minecraft:font/icon/health.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/health.png) |
+| A | `minecraft:font/icon/special_attack.png` | ![minecraft:font/icon/special_attack.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/special_attack.png) |
+| D | `minecraft:font/icon/special_defense.png` | ![minecraft:font/icon/special_defense.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/special_defense.png) |
+| F | `minecraft:font/icon/defense.png` | ![minecraft:font/icon/defense.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/defense.png) |
+| h | `minecraft:font/icon/health.png` | ![minecraft:font/icon/health.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/health.png) |
 
 ## minecraft:sign
 
