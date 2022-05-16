@@ -20,7 +20,7 @@
 | T | `minecraft:font/icon/thief.png` | ![minecraft:font/icon/thief.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/thief.png) |
 | p | `minecraft:font/icon/physical.png` | ![minecraft:font/icon/physical.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/physical.png) |
 | f | `minecraft:font/icon/fire.png` | ![minecraft:font/icon/fire.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/fire.png) |
-| c | `minecraft:font/icon/cold.png` | ![minecraft:font/icon/cold.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/cold.png) |
+| c | `minecraft:font/icon/ice.png` | ![minecraft:font/icon/ice.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/ice.png) |
 | n | `minecraft:font/icon/lightning.png` | ![minecraft:font/icon/lightning.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/lightning.png) |
 | l | `minecraft:font/icon/light.png` | ![minecraft:font/icon/light.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/light.png) |
 | d | `minecraft:font/icon/dark.png` | ![minecraft:font/icon/dark.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/dark.png) |
