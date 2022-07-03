@@ -23,7 +23,7 @@
 <br>
 <br>fantasia/0:ひんやりとした感じ なにか詠唱、凍結の様な効果音
 <br>
-```mcfunction
+```
 command1
 <br>command2
 ```
