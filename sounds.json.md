@@ -27,102 +27,85 @@
 playsound minecraft:ambient.cave_2 master @s ~ ~ ~ 0.8 1.7
 </code></pre>
 <br>fantasia/1:きらきら 光系な感じがする
-```
-playsound minecraft:ambient.crimson_forest.shine_1 master @s ~ ~ ~ 0.8 1.8
+<pre><code>playsound minecraft:ambient.crimson_forest.shine_1 master @s ~ ~ ~ 0.8 1.8
 playsound minecraft:ambient.crimson_forest.shine_2 master @s ~ ~ ~ 0.8 0.7
 playsound minecraft:ambient.crimson_forest.shine_3 master @s ~ ~ ~ 0.8 0.9
-```
+</code></pre>
 <br>fantasia/2:入りの効果音と後の効果音を組み合わせた感じ 魔法の音 闇の音
-```
-playsound minecraft:ambient.nether_waste.mood_3 master @s ~ ~ ~ 1.0 1.8
+<pre><code>playsound minecraft:ambient.nether_waste.mood_3 master @s ~ ~ ~ 1.0 1.8
 playsound minecraft:block.respawn_anchor.charge master @s ~ ~ ~ 1.0 1.4
-```
+</code></pre>
 <br>fantasia/4:これはfantasia/1派生かなぁ ちょっと光が強くなった感じある
-```
-playsound minecraft:ambient.crimson_forest.shine_1 master @s ~ ~ ~ 0.8 1.8
+<pre><code>playsound minecraft:ambient.crimson_forest.shine_1 master @s ~ ~ ~ 0.8 1.8
 playsound minecraft:ambient.crimson_forest.shine_2 master @s ~ ~ ~ 0.8 1.7
 playsound minecraft:ambient.crimson_forest.shine_1 master @s ~ ~ ~ 0.8 1.4
 playsound minecraft:ambient.nether_waste.mood_3 master @s ~ ~ ~ 1.0 1.7
 playsound minecraft:ambient.nether_waste.mood_3 master @s ~ ~ ~ 1.0 1.1
 playsound minecraft:ambient.crimson_forest.shine_3 master @s ~ ~ ~ 0.8 0.8
-```
+</code></pre>
 <br>fantasia/5:重々しい感じ これ金属音にいいな
-```
-playsound minecraft:entity.shulker.shoot master @s ~ ~ ~ 1.0 2.0
+<pre><code>playsound minecraft:entity.shulker.shoot master @s ~ ~ ~ 1.0 2.0
 playsound minecraft:block.bell.use master @s ~ ~ ~ 1.0 1.8
 playsound minecraft:block.bell.use master @s ~ ~ ~ 1.0 0.9
 playsound ambient.nether_waste.mood_4 master @s ~ ~ ~ 1.0 1.5
 #playsound minecraft:ambient.nether_waste.mood_3 master @s ~ ~ ~ 1.0 1.6
-```
+</code></pre>
 <br><br>magical/0:この音好き 闇の音 
-```
-playsound minecraft:ambient.cave_7 master @s ~ ~ ~ 1.0 1.73
+<pre><code>playsound minecraft:ambient.cave_7 master @s ~ ~ ~ 1.0 1.73
 playsound minecraft:ambient.cave_7 master @s ~ ~ ~ 1.0 2.0
-```
+</code></pre>
 <br>magical/1:フランジャー効果を使った効果音 闇、呪文ぽい？
-```
-playsound minecraft:ambient.cave_12 master @s ~ ~ ~ 1.0 1.0
+<pre><code>playsound minecraft:ambient.cave_12 master @s ~ ~ ~ 1.0 1.0
 playsound minecraft:ambient.cave_12 master @s ~ ~ ~ 1.0 2.0
 playsound minecraft:ambient.cave_12 master @s ~ ~ ~ 1.0 1.001
-```
+</code></pre>
 <br>magical/2:闇だね～ ギュオ～って感じ
-```
-playsound minecraft:ambient.cave_15 master @s ~ ~ ~ 1.0 2.0
-```
+<pre><code>playsound minecraft:ambient.cave_15 master @s ~ ~ ~ 1.0 2.0
+</code></pre>
 <br>magical/4:癖がすごい 機械とかSF的な印象
-```
-playsound minecraft:ambient.crimson_forest.mood_4 master @s ~ ~ ~ 1.0 1.8
-```
+<pre><code>playsound minecraft:ambient.crimson_forest.mood_4 master @s ~ ~ ~ 1.0 1.8
+</code></pre>
 <br>magical/5:ちょっとバイオチックなユニークな効果音 んー多分雷にやや分類される
-```
-playsound minecraft:ambient.warped_forest.mood_1 master @s ~ ~ ~ 1.0 1.5
+<pre><code>playsound minecraft:ambient.warped_forest.mood_1 master @s ~ ~ ~ 1.0 1.5
 playsound minecraft:ambient.warped_forest.mood_2 master @s ~ ~ ~ 1.0 1.8
 playsound minecraft:ambient.warped_forest.mood_3 master @s ~ ~ ~ 1.0 1.8
 playsound minecraft:ambient.warped_forest.mood_7 master @s ~ ~ ~ 1.0 0.7
-```
+</code></pre>
 <br>magical/7:自分の感想？？？？？
-```
-playsound minecraft:block.end_portal_frame.fill_1 master @s ~ ~ ~ 1.0 0.5
+<pre><code>playsound minecraft:block.end_portal_frame.fill_1 master @s ~ ~ ~ 1.0 0.5
 playsound minecraft:block.end_portal_frame.fill_3 master @s ~ ~ ~ 1.0 0.5
 playsound block.grindstone.use_3 master @s ~ ~ ~ 1.0 0.7
-```
+</code></pre>
 <br>magical/8:チャージっぽい、これも効果音一つだけ、思いつきやすいかも レーザーをチャージする音だこれ
-```
-playsound block.respawn_anchor.set_spawn_1 master @s ~ ~ ~ 1.0 1.8
-```
+<pre><code>playsound block.respawn_anchor.set_spawn_1 master @s ~ ~ ~ 1.0 1.8
+</code></pre>
 <br>magical/10:不気味 何か呪文を唱える音(闇系の
-```
-playsound ambient.warped_forest.mood_3 master @s ~ ~ ~ 0.8 1.7
+<pre><code>playsound ambient.warped_forest.mood_3 master @s ~ ~ ~ 0.8 1.7
 playsound ambient.warped_forest.mood_3 master @s ~ ~ ~ 0.8 1.4
 playsound ambient.warped_forest.mood_3 master @s ~ ~ ~ 0.8 1.1
 playsound ambient.warped_forest.mood_3 master @s ~ ~ ~ 0.8 0.95
 playsound ambient.warped_forest.mood_3 master @s ~ ~ ~ 0.8 0.6
-```
+</code></pre>
 <br>magical/long1:フランジャー効果を使ったやつ、なんでlongと命名したのかは不明 氷？光
-```
-playsound block.respawn_anchor.deplete_1 master @s ~ ~ ~ 1.0 0.5
+<pre><code>playsound block.respawn_anchor.deplete_1 master @s ~ ~ ~ 1.0 0.5
 #playsound block.respawn_anchor.deplete_1 master @s ~ ~ ~ 1.0 0.501
-```
+</code></pre>
 <br>magical/long2:ロング呪文
-```
-playsound minecraft:block.beacon.power_select master @s ~ ~ ~ 1.0 1.4
+<pre><code>playsound minecraft:block.beacon.power_select master @s ~ ~ ~ 1.0 1.4
 playsound ambient.underwater.loop.additions.ultra_rare_4 master @s ~ ~ ~ 1.0 1.4
 playsound ambient.warped_forest.mood_1 master @s ~ ~ ~ 1.0 0.5
 playsound ambient.warped_forest.mood_1 master @s ~ ~ ~ 1.0 0.51
-```
+</code></pre>
 <br>magical/long3:結局フランジャー系 砕けた氷？ ビリビリというよりは自然的な、雷鳴
-```
-playsound minecraft:ambient.cave_16 master @s ~ ~ ~ 1.0 0.8
+<pre><code>playsound minecraft:ambient.cave_16 master @s ~ ~ ~ 1.0 0.8
 playsound minecraft:ambient.cave_16 master @s ~ ~ ~ 1.0 0.802
 playsound minecraft:item.trident.thunder master @s ~ ~ ~ 1.0 0.8
-```
+</code></pre>
 <br><br>charging/0:空洞音を組み合わせたチャージ音 流用しにくい
-```
-playsound minecraft:ambient.cave_10 master @s ~ ~ ~ 1.0 0.8
+<pre><code>playsound minecraft:ambient.cave_10 master @s ~ ~ ~ 1.0 0.8
 playsound minecraft:ambient.cave_10 master @s ~ ~ ~ 1.0 1.7
-```
+</code></pre>
 <br>charging/1:重々しい感じの音 うーんこれは闇
-```
-playsound minecraft:ambient.basalt_deltas.twist_4 master @s ~ ~ ~ 0.5 1.8
+<pre><code>playsound minecraft:ambient.basalt_deltas.twist_4 master @s ~ ~ ~ 0.5 1.8
 playsound minecraft:ambient.basalt_deltas.twist_4 master @s ~ ~ ~ 0.5 1.804
-```
+</code></pre>
