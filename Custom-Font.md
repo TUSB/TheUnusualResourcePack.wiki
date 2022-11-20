@@ -39,3 +39,25 @@
 | - | - | - |
 | ① | `minecraft:font/sign/trade.png` | ![minecraft:font/sign/trade.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/trade.png) |
 | ② | `minecraft:font/sign/teleport.png` | ![minecraft:font/sign/teleport.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/teleport.png) |
+
+## minecraft:damage
+
+```
+{"text":"","font":"damage"}
+```
+
+| chars | path | image |
+| - | - | - |
+| 1234567890- | `minecraft:font/value/damage/number.png` | ![minecraft:font/value/damage/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/damage/number.png) |
+| . | `minecraft:font/value/damage/dot.png` | ![minecraft:font/value/damage/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/damage/dot.png) |
+
+## minecraft:health
+
+```
+{"text":"","font":"health"}
+```
+
+| chars | path | image |
+| - | - | - |
+| 1234567890+ | `minecraft:font/value/health/number.png` | ![minecraft:font/value/health/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/number.png) |
+| . | `minecraft:font/value/health/dot.png` | ![minecraft:font/value/health/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/dot.png) |
