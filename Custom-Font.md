@@ -39,6 +39,8 @@
 | - | - | - |
 | ① | `minecraft:font/sign/trade.png` | ![minecraft:font/sign/trade.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/trade.png) |
 | ② | `minecraft:font/sign/teleport.png` | ![minecraft:font/sign/teleport.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/teleport.png) |
+| ⑪ | `minecraft:font/sign/upgrade_white.png` | ![minecraft:font/sign/upgrade_white.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/upgrade_white.png) |
+| ⑫ | `minecraft:font/sign/upgrade_black.png` | ![minecraft:font/sign/upgrade_black.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/upgrade_black.png) |
 
 ## minecraft:damage
 
