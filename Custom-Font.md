@@ -42,24 +42,46 @@
 | ⑪ | `minecraft:font/sign/upgrade_white.png` | ![minecraft:font/sign/upgrade_white.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/upgrade_white.png) |
 | ⑫ | `minecraft:font/sign/upgrade_black.png` | ![minecraft:font/sign/upgrade_black.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/sign/upgrade_black.png) |
 
-## minecraft:damage
+## minecraft:health_minus
 
 ```
-{"text":"","font":"damage"}
-```
-
-| chars | path | image |
-| - | - | - |
-| 1234567890- | `minecraft:font/value/damage/number.png` | ![minecraft:font/value/damage/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/damage/number.png) |
-| . | `minecraft:font/value/damage/dot.png` | ![minecraft:font/value/damage/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/damage/dot.png) |
-
-## minecraft:health
-
-```
-{"text":"","font":"health"}
+{"text":"","font":"health_minus"}
 ```
 
 | chars | path | image |
 | - | - | - |
-| 1234567890+ | `minecraft:font/value/health/number.png` | ![minecraft:font/value/health/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/number.png) |
-| . | `minecraft:font/value/health/dot.png` | ![minecraft:font/value/health/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/dot.png) |
+| 1234567890- | `minecraft:font/value/health/minus/number.png` | ![minecraft:font/value/health/minus/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/minus/number.png) |
+| . | `minecraft:font/value/health/minus/dot.png` | ![minecraft:font/value/health/minus/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/minus/dot.png) |
+
+## minecraft:health_plus
+
+```
+{"text":"","font":"health_plus"}
+```
+
+| chars | path | image |
+| - | - | - |
+| 1234567890+ | `minecraft:font/value/health/plus/number.png` | ![minecraft:font/value/health/plus/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/plus/number.png) |
+| . | `minecraft:font/value/health/plus/dot.png` | ![minecraft:font/value/healt/value/health_minus/h/plus/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/health/plus/dot.png) |
+
+## minecraft:mana_minus
+
+```
+{"text":"","font":"mana_minus"}
+```
+
+| chars | path | image |
+| - | - | - |
+| 1234567890- | `minecraft:font/value/mana/minus/number.png` | ![minecraft:font/value/mana/minus/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/mana/minus/number.png) |
+| . | `minecraft:font/value/mana/minus/dot.png` | ![minecraft:font/value/mana/minus/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/mana/minus/dot.png) |
+
+## minecraft:mana_plus
+
+```
+{"text":"","font":"mana_plus"}
+```
+
+| chars | path | image |
+| - | - | - |
+| 1234567890+ | `minecraft:font/value/mana/plus/number.png` | ![minecraft:font/value/mana/plus/number.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/mana/plus/number.png) |
+| . | `minecraft:font/value/mana/plus/dot.png` | ![minecraft:font/value/mana/plus/dot.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/value/mana/plus/dot.png) |
