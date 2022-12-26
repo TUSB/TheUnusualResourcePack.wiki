@@ -28,6 +28,7 @@
 | F | `minecraft:font/icon/status/defense.png` | ![minecraft:font/icon/status/defense.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/status/defense.png) |
 | A | `minecraft:font/icon/status/special_attack.png` | ![minecraft:font/icon/status/special_attack.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/status/special_attack.png) |
 | D | `minecraft:font/icon/status/special_defense.png` | ![minecraft:font/icon/status/special_defense.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/status/special_defense.png) |
+| m | `minecraft:font/icon/message.png` | ![minecraft:font/icon/message.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/message.png) |
 
 ## minecraft:sign
 
