@@ -18,6 +18,15 @@
 |entity.evoker.cast_spell|entity.evoker.cast_spell_1<br>entity.evoker.cast_spell_2|魔法的な音|
 |entity.evoker.prepare_attack|entity.evoker.prepare_attack_1<br>entity.evoker.prepare_attack_2|唸り声のような音|
 |entity.illusioner.mirror_move|entity.illusioner.mirror_move_1<br>entity.illusioner.mirror_move_2|エンダーマンのテレポート音を若干アレンジしたような音|
+|unknown<br>(ambient/basalt_deltas/active)<br>|ambient.basalt_deltas.active_1<br>ambient.basalt_deltas.active_2<br>ambient.basalt_deltas.active_3<br>ambient.basalt_deltas.active_4<br>|全体的に重い感じのある反響音|
+|unknown<br>(ambient/basalt_deltas/basaltground4)<br>|ambient.basalt_deltas.basaltground_4|遠くで雷鳴が劈くような音|
+|unknown<br>(random/door_close)<br>|random.door.close_1|ドアを閉じる音|
+|unknown<br>(random/door_close)<br>|random.door.open_1|ドアを開く音|
+|unknown<br>(mob/goat/impact3)<br>|mob.goat.impact_3|叩きつけられる音|
+|unknown<br>(entity/boober/retrueve3)<br>|entity.boober.retrieve_3|弓の発射音|
+|unknown<br>(block/tuff/break5)<br>|block.tuff.break_5|軽い破裂音|
+|unknown<br>(block/wooden_door/clause3)<br>|block.wooden_door.clause_3||
+|unknown<br>(random/classic_hurt)<br>|random.classic_hurt|野太い声|
 <br>
 ### 効果音ファンクション群のメモ
 <br>
