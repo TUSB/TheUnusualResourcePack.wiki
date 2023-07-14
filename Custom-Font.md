@@ -14,7 +14,7 @@
 | N | `minecraft:font/icon/job/ninja.png` | ![minecraft:font/icon/job/ninja.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/ninja.png) |
 | H | `minecraft:font/icon/job/hunter.png` | ![minecraft:font/icon/job/hunter.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/hunter.png) |
 | W | `minecraft:font/icon/job/white_mage.png` | ![minecraft:font/icon/job/white_mage.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/white_mage.png) |
-| N | `minecraft:font/icon/job/black_mage.png` | ![minecraft:font/icon/job/black_mage.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/black_mage.png) |
+| B | `minecraft:font/icon/job/black_mage.png` | ![minecraft:font/icon/job/black_mage.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/black_mage.png) |
 | S | `minecraft:font/icon/job/summoner.png` | ![minecraft:font/icon/job/summoner.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/summoner.png) |
 | P | `minecraft:font/icon/job/puppet_master.png` | ![minecraft:font/icon/job/puppet_master.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/puppet_master.png) |
 | T | `minecraft:font/icon/job/thief.png` | ![minecraft:font/icon/job/thief.png](https://github.com/TUSB/TheUnusualResourcePack/blob/main/assets/minecraft/textures/font/icon/job/thief.png) |
