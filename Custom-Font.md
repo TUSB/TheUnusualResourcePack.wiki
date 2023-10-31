@@ -42,6 +42,7 @@
 | ② | `minecraft:font/sign/teleport.png` | ![minecraft:font/sign/teleport.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/teleport.png) |
 | ⑪ | `minecraft:font/sign/upgrade_white.png` | ![minecraft:font/sign/upgrade_white.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/upgrade_white.png) |
 | ⑫ | `minecraft:font/sign/upgrade_black.png` | ![minecraft:font/sign/upgrade_black.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/upgrade_black.png) |
+| ⑰ | `minecraft:font/sign/sheep_spawner.png` | ![minecraft:font/sign/sheep_spawner.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/sheep_spawner.png) |
 
 ## minecraft:health_minus
 
