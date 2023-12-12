@@ -44,6 +44,14 @@
 | ⑪ | `minecraft:font/sign/upgrade_white.png` | ![minecraft:font/sign/upgrade_white.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/upgrade_white.png) |
 | ⑫ | `minecraft:font/sign/upgrade_black.png` | ![minecraft:font/sign/upgrade_black.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/upgrade_black.png) |
 | ⑰ | `minecraft:font/sign/sheep_spawner.png` | ![minecraft:font/sign/sheep_spawner.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/sheep_spawner.png) |
+| ㉒ | `minecraft:font/sign/knight_soul.png` | ![minecraft:font/sign/knight_soul.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/knight_soul.png) |
+| ㉓ | `minecraft:font/sign/ninja_soul.png` | ![minecraft:font/sign/ninja_soul.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/ninja_soul.png) |
+| ㉔ | `minecraft:font/sign/hunter_soul.png` | ![minecraft:font/sign/hunter_soul.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/hunter_soul.png) |
+| ㉕ | `minecraft:font/sign/white_mage_soul.png` | ![minecraft:font/sign/white_mage_soul.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/white_mage_soul.png) |
+| ㉖ | `minecraft:font/sign/black_mage_soul.png` | ![minecraft:font/sign/black_mage_soul.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/black_mage_soul.png) |
+| ㉗ | `minecraft:font/sign/summoner_soul.png` | ![minecraft:font/sign/summoner_soul.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/summoner_soul.png) |
+| ㉙ | `minecraft:font/sign/trade2.png` | ![minecraft:font/sign/trade2.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/trade2.png) |
+| ㉚ | `minecraft:font/sign/sculk_catalyst_top_bloom.png` | ![minecraft:font/sign/sculk_catalyst_top_bloom.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/sign/sculk_catalyst_top_bloom.png) |
 
 ## minecraft:health_minus
 
