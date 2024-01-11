@@ -25,7 +25,7 @@
 |unknown<br>(mob/goat/impact3)<br>|mob.goat.impact_3|叩きつけられる音|
 |unknown<br>(entity/boober/retrueve3)<br>|entity.boober.retrieve_3|弓の発射音|
 |unknown<br>(block/tuff/break5)<br>|block.tuff.break_5|軽い破裂音|
-|unknown<br>(block/wooden_door/clause3)<br>|block.wooden_door.clause_3||
+|unknown<br>(block/wooden_door/close3)<br>|block.wooden_door.close_3||
 |unknown<br>(random/classic_hurt)<br>|random.classic_hurt|野太い声|
 <br>
 ### 効果音ファンクション群のメモ
