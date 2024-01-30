@@ -30,6 +30,7 @@
 | D | `minecraft:font/icon/status/special_defense.png` | ![minecraft:font/icon/status/special_defense.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/icon/status/special_defense.png) |
 | m | `minecraft:font/icon/message.png` | ![minecraft:font/icon/message.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/icon/message.png) |
 | E | `minecraft:font/icon/elite_enemy.png` | ![minecraft:font/icon/elite_enemy.png](https://github.com/TUSB/TheUnusualResourcePack/blob/1-19-4/assets/minecraft/textures/font/icon/elite_enemy.png) |
+| r | `minecraft:item/ender_eye.png` |  |
 
 ## minecraft:sign
 
